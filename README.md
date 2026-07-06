@@ -55,6 +55,23 @@ Documentation
 Support
 ```
 
+## Featured Projects
+
+### Power BI Analytics
+- **[Healthcare Analytics - Power BI](https://github.com/ririahi/Healthcare-Analytics-Power-BI-)** - Comprehensive healthcare data analytics dashboard built with Power BI
+
+### BI Publisher Reports
+- **[Leave Balance Monitoring - BI Publisher](https://github.com/ririahi/Leave-Balance-Monitoring-BI-Publisher-)** - Absence management reporting solution using Oracle BI Publisher
+- **[Time & Labor Reports - BI Publisher](https://github.com/ririahi/Time-Labor-Reports-BI-Publisher-)** - Time and labor reporting and analysis using BI Publisher
+
+### OTBI Analytics
+- **[Learning Analytics - OTBI](https://github.com/ririahi/Learning-Analytics-OTBI-)** - Learning and development insights using Oracle Transactional Business Intelligence
+- **[Help Desk Analytics - OTBI](https://github.com/ririahi/Help-Desk-Analytics-OTBI-)** - Service desk metrics and KPI reporting with OTBI
+
+### Oracle Fusion Data Intelligence (FDI)
+- **[Recruitment Analytics Dashboard - Oracle FDI](https://github.com/ririahi/Recruitment-Analytics-Dashboard-Oracle-FDI-)** - Recruitment pipeline and hiring analytics using Fusion Data Intelligence
+- **[HR Executive Dashboard - Oracle FDI](https://github.com/ririahi/oracle-fdi-hr-executive-dashboard)** - Executive-level HR KPIs and workforce metrics dashboard
+
 ---
 
 *This portfolio is a collection of my professional projects and expertise in Oracle HCM solutions.*
